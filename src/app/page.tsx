@@ -9,7 +9,7 @@ import { ChatInputProvider } from "@/lib/chat-input-context";
 import { AgentState } from "@/lib/types";
 import { useRef, useMemo, useState, useEffect } from "react";
 
-const API_KEY_STORAGE_KEY = "AIzaSyD36YM-nreFUlhKtn3BVqGhgl3PSZX7uus";
+const API_KEY_STORAGE_KEY = "AIzaSyDxxxxxxxxxxxx";
 
 export default function SceneCreatorPage() {
   // API key state with localStorage persistence
